@@ -4,6 +4,8 @@ public class PlayerMovement : MonoBehaviour
 {
     private Rigidbody2D rb;
     private SpriteRenderer sprite;
+    public CodeLevelInteractions codeLevelInteractions;
+
     public float movement;
     public Transform groundCheck;
     public float groundCheckRadius = 0.2f;
@@ -11,7 +13,7 @@ public class PlayerMovement : MonoBehaviour
 
     [SerializeField] float moveSpeed = 10f;
     [SerializeField] float jumpForce = 18f;
-    private bool isGrounded;
+    public bool isGrounded;
 
     private Animator animator;
 
@@ -21,9 +23,9 @@ public class PlayerMovement : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        sprite = GetComponent<SpriteRenderer>();
+        sprite = GetComponentInChildren<SpriteRenderer>();
         rb = GetComponent<Rigidbody2D>();
-        animator = GetComponent<Animator>();
+        animator = GetComponentInChildren<Animator>();
     }
 
     // Update is called once per frame
@@ -60,6 +62,12 @@ public class PlayerMovement : MonoBehaviour
 
     private void SetAnimation(float movement)
     {
+        if(codeLevelInteractions != null && codeLevelInteractions.isLongFall)
+        {
+            animator.Play("LongFall");
+            return;
+        }
+
         if (isGrounded)
         {
             if(movement == 0)

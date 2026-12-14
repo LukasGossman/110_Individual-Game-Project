@@ -1,10 +1,23 @@
 using UnityEngine;
 
+[System.Serializable]
+public class PowerUpSettings
+{
+    public string powerUpName;
+    public RuntimeAnimatorController controller;
+    public Vector2 colliderSize;
+    public Vector2 colliderOffset;
+    public float gravityScale = 1f;
+}
+
 public class PowerUpManager : MonoBehaviour
 {
    public Animator animator;
-   public RuntimeAnimatorController[] powerUpControllers;
-   public int currentPowerUp = 0;
+    public BoxCollider2D playerCollider;
+    public PowerUpSettings[] powerUps;
+    public string currentPowerUpName = "Original";
+    public int currentPowerUp = 0;
+    public Rigidbody2D rb;
     
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -44,9 +57,27 @@ public class PowerUpManager : MonoBehaviour
     }
     public void ChangePowerUp(int index)
     {
-        currentPowerUp = index;
 
-        animator.runtimeAnimatorController = powerUpControllers[currentPowerUp];
+        if (index >= 0 && index < powerUps.Length)
+        {
+            if (powerUps[index] != null && powerUps[index].controller != null)
+                
+            {
+                currentPowerUp = index;
+                currentPowerUpName = powerUps[index].powerUpName;
+
+                animator.runtimeAnimatorController = powerUps[index].controller;
+                    
+
+                playerCollider.size = powerUps[index].colliderSize;
+                   
+
+                playerCollider.offset = powerUps[index].colliderOffset;
+
+                rb.gravityScale = powerUps[index].gravityScale;
+                    
+            }
+        }
 
     }
 

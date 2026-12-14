@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: cbeb0f1804d8ac94d8418ff475557cc4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2070951511405831783
+    second: Shared_WrongLetterShock_0
+  - first:
+      213: -6621891355014493374
+    second: Shared_WrongLetterShock_1
+  - first:
+      213: 5717256724909286708
+    second: Shared_WrongLetterShock_2
+  - first:
+      213: -3584309840086259023
+    second: Shared_WrongLetterShock_3
+  - first:
+      213: -8811627039440686933
+    second: Shared_WrongLetterShock_4
+  - first:
+      213: 5412213498488821107
+    second: Shared_WrongLetterShock_5
+  - first:
+      213: 5803902177714462716
+    second: Shared_WrongLetterShock_6
+  - first:
+      213: 8977495673663114820
+    second: Shared_WrongLetterShock_7
+  - first:
+      213: 4203176212139229038
+    second: Shared_WrongLetterShock_8
+  - first:
+      213: -5761019995634129525
+    second: Shared_WrongLetterShock_9
+  - first:
+      213: -1033627155043457528
+    second: Shared_WrongLetterShock_10
+  - first:
+      213: 2612653949547553465
+    second: Shared_WrongLetterShock_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shared_WrongLetterShock_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 6
+        width: 63
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76627606d6f7dbc10800000000000000
+      internalID: 2070951511405831783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shared_WrongLetterShock_1
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 6
+        width: 58
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b812b95e05a14a0800000000000000
+      internalID: -6621891355014493374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shared_WrongLetterShock_2
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 6
+        width: 61
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4356ee133b6c75f40800000000000000
+      internalID: 5717256724909286708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shared_WrongLetterShock_3
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 6
+        width: 61
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1baa8b0e039f14ec0800000000000000
+      internalID: -3584309840086259023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shared_WrongLetterShock_4
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 6
+        width: 55
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba039e4c4efc6b580800000000000000
+      internalID: -8811627039440686933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shared_WrongLetterShock_5
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 9
+        width: 30
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3751002708b0c1b40800000000000000
+      internalID: 5412213498488821107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shared_WrongLetterShock_6
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 8
+        width: 32
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cff59cdb74a9b8050800000000000000
+      internalID: 5803902177714462716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shared_WrongLetterShock_7
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 8
+        width: 35
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44ecb4910c8769c70800000000000000
+      internalID: 8977495673663114820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shared_WrongLetterShock_8
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 8
+        width: 36
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f3eecde7ea45a30800000000000000
+      internalID: 4203176212139229038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shared_WrongLetterShock_9
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 15
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b852e4056debc00b0800000000000000
+      internalID: -5761019995634129525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shared_WrongLetterShock_10
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 8
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806ef613491d7a1f0800000000000000
+      internalID: -1033627155043457528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shared_WrongLetterShock_11
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 9
+        width: 34
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2adc7bce2024420800000000000000
+      internalID: 2612653949547553465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shared_WrongLetterShock_0: 2070951511405831783
+      Shared_WrongLetterShock_1: -6621891355014493374
+      Shared_WrongLetterShock_10: -1033627155043457528
+      Shared_WrongLetterShock_11: 2612653949547553465
+      Shared_WrongLetterShock_2: 5717256724909286708
+      Shared_WrongLetterShock_3: -3584309840086259023
+      Shared_WrongLetterShock_4: -8811627039440686933
+      Shared_WrongLetterShock_5: 5412213498488821107
+      Shared_WrongLetterShock_6: 5803902177714462716
+      Shared_WrongLetterShock_7: 8977495673663114820
+      Shared_WrongLetterShock_8: 4203176212139229038
+      Shared_WrongLetterShock_9: -5761019995634129525
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

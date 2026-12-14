@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Cut_Override
+  m_Controller: {fileID: 9100000, guid: 5442470d463d66c489e81f8a60b2ed98, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 60e86a76df3c3164f8ba64cc3be05525, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 9c4a984117f15ed4f97d8e80f5b6d0b2, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: a9e1fadbf4ecbbf4e9cf05f5472d70cb, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 2be22e62b3a84df49ab04c95ecadea58, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 3bad155d54483a14dbcd29b36afa90b9, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 413c9566584cd0241be41fbb8ea14d38, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: b6f21f29b00f27d4982da20243bb46de, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 800adf55120d25542879c4f683f76b2a, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 44e9ede9d2dcd864e9306b1451714510, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: ab2ab3551b2c57441bd0382d07f70c50, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: e0355c490d0c0a44aab6ca32a65916b7, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 56ed5e17b8ae034409606d99c743da9d, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 5682024a2686d504d9c85d6c4ca727f9, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: f6baf187474bdad48a0089f4528274a6, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 8474b27b7271765478b4a1a0af324409, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8474b27b7271765478b4a1a0af324409, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 63ab604814f2a7149b9495294bdbb640, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 63ab604814f2a7149b9495294bdbb640, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: fdfe356e5d3800f4f9989c638e206b68, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 4574ab9b0a9c3aa42ba118157b720d6c, type: 2}
