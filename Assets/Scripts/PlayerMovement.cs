@@ -67,6 +67,11 @@ public class PlayerMovement : MonoBehaviour
             animator.Play("LongFall");
             return;
         }
+        if (animator.GetCurrentAnimatorStateInfo(0).IsName("Transform") && animator.GetCurrentAnimatorStateInfo(0).normalizedTime < 1f)
+    
+        {
+            return;
+        }
 
         if (isGrounded)
         {

@@ -54,6 +54,7 @@ public class PowerUpManager : MonoBehaviour
             ChangePowerUp(4);
             Debug.Log("small key pressed");
         }
+
     }
     public void ChangePowerUp(int index)
     {
@@ -75,6 +76,8 @@ public class PowerUpManager : MonoBehaviour
                 playerCollider.offset = powerUps[index].colliderOffset;
 
                 rb.gravityScale = powerUps[index].gravityScale;
+
+                animator.Play("Transform", 0, 0f);
                     
             }
         }
