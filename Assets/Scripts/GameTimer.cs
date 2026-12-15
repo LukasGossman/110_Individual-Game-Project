@@ -1,15 +1,18 @@
 
+using TMPro;
 using UnityEngine;
 
 public class GameTimer : MonoBehaviour
 {
     [Header("Timer Settings")]
     [SerializeField, Min(0f)] private float startingTime = 60f;
+    [SerializeField] TextMeshProUGUI timerText;
 
     // The player's remaining time.
     [SerializeField] private float timeRemaining;
 
-    private PlayerRespawn playerRespawn;
+   
+    public CodeLevelInteractions codeInteractions;
 
     // Prevents the timer from repeatedly triggering death.
     private bool timerExpired = false;
@@ -19,7 +22,7 @@ public class GameTimer : MonoBehaviour
 
     private void Awake()
     {
-        playerRespawn = GetComponent<PlayerRespawn>();
+        
 
         // Initialize the timer when the game starts.
         timeRemaining = Mathf.Max(0f, startingTime);
@@ -39,8 +42,12 @@ public class GameTimer : MonoBehaviour
             timerExpired = true;
 
             // Kill the player through their existing respawn system.
-            playerRespawn.Die();
+            codeInteractions.PlayerDeath("Shock");
         }
+
+        int minutes = Mathf.FloorToInt(timeRemaining / 60);
+        int seconds = Mathf.FloorToInt(timeRemaining % 60);
+        timerText.text = string.Format("{0:00}:{1:00}", minutes, seconds);
     }
 
     public void ResetTimer()

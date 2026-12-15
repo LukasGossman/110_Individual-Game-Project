@@ -92,20 +92,5 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
-   // private void OnCollisionEnter2D(Collision2D collision)
-    //{
-       // if (collision.gameObject.CompareTag("Capital"))
-        //{
-           // animator.Play("Shock");
-
-           // "Game Over"          
-      //  }
-
-        // if (collision.gameObject.CompareTag("erase"))
-     //   {
-
-       // }
-
-        // if (collision.gameObject.CompareTag("symbol") && playername == erase)
-   // }
+   
 }

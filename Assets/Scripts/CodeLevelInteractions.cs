@@ -43,7 +43,27 @@ public class CodeLevelInteractions : MonoBehaviour
             StartCoroutine(CutPlatform(collision.gameObject));
            
         }
-    }
+
+        else if (collision.gameObject.CompareTag("spike"))
+        {
+            PlayerDeath("Shock");
+        }
+
+        else if (collision.gameObject.CompareTag("fire"))
+        {
+            if (powerUpManager.currentPowerUpName == "Fire")
+            {
+                RemoveFire(collision.gameObject);
+            }
+
+            else
+            {
+                PlayerDeath("Shock");
+            }
+                
+        }
+
+           }
 
     public void PlayerDeath(string deathAnimation)
     {
@@ -119,7 +139,12 @@ public class CodeLevelInteractions : MonoBehaviour
         }
     }
 
-   
+    private void RemoveFire(GameObject fire)
+    {
+        fire.SetActive(false);
+
+    }
+
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

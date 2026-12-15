@@ -9,6 +9,8 @@ TagManager:
   - platform
   - erase
   - symbol
+  - spike
+  - fire
   layers:
   - Default
   - TransparentFX
